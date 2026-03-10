@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Filmes</h1>
+    </header>
+
+    <section class="form-section">
+        <form>
+            <input 
+                type="text" 
+                placeholder="Nome do filme"
+                data-form-nome
+                required
+            >
+            <select data-form-genero required>
+                <option value="">Selecione o gênero</option>
+                <option value="Ação">Ação</option>
+                <option value="Comédia">Comédia</option>
+                <option value="Drama">Drama</option>
+                <option value="Terror">Terror</option>
+                <option value="Ficção Científica">Ficção Científica</option>
+                <option value="Romance">Romance</option>
+                <option value="Animação">Animação</option>
+            </select>
+
+            <button type="submit" data-form-button>
+                <i class="fa-solid fa-plus"></i>
+            </button>
+        </form>
+    </section>
+
+    <ul class="catalogo" data-list></ul>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
